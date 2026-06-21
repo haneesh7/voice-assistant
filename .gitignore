@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+model/
+notes/
+app/static/screenshots/*.png
+app/static/screenshots/*.jpg
+.idea/
+.vscode/
+.DS_Store
